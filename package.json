@@ -1,0 +1,15 @@
+{
+  "name": "claude-context-bar",
+  "version": "1.0.0",
+  "description": "Color-coded context window usage bar for Claude Code statusline",
+  "bin": {
+    "claude-context-bar": "./bin/setup.sh"
+  },
+  "keywords": ["claude-code", "statusline", "context-window", "cli"],
+  "author": "abhattacherjee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abhattacherjee/claude-context-bar"
+  }
+}
