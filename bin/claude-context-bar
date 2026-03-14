@@ -11,7 +11,7 @@ echo ""
 # Ensure ~/.claude exists
 mkdir -p "$CLAUDE_DIR"
 
-# 1. Write the statusline script directly (portable — no path resolution needed)
+# 1. Write the statusline script directly
 cat > "$DEST" << 'STATUSLINE'
 #!/bin/bash
 # Claude Code statusline - 2-line display with context bar
